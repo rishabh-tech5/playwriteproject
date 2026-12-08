@@ -101,8 +101,10 @@ pipeline {
 
           switch (params.TEST_SUITE) {
             case 'all':
+              testPath = '.'
+              break
             case 'test':
-              testPath = 'test/'
+              testPath = 'test_sample.py'
               break
             case 'first_test':
               testPath = 'first_test.py'

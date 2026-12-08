@@ -3,7 +3,7 @@ pytest>=7.4.0
 playwright>=1.40.0
 pytest-playwright>=0.4.0
 pytest-html>=4.1.0
-
+allure-pytest
 # Optional: for data-driven tests
 # pandas>=2.0.0
 # openpyxl>=3.1.0

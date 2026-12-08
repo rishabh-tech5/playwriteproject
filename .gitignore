@@ -10,3 +10,9 @@ desktop.ini
 **/desktop.ini
 reports/
 test/reports/
+# Allure reports
+allure-results/
+allure-report/
+
+# Playwright test artifacts
+test-results/

@@ -128,8 +128,8 @@ pipeline {
 
             & .\\\\venv\\\\Scripts\\\\python.exe -m pytest '${testPath}' --browser='${params.BROWSER}' ${modeArg} --html="reports/report_${params.BROWSER}_${env.BUILD_NUMBER}.html" --self-contained-html --junitxml="reports/results_${params.BROWSER}_${env.BUILD_NUMBER}.xml" -v
 
-            if (\\$LASTEXITCODE -ne 0) {
-              exit \\$LASTEXITCODE
+            if (\$LASTEXITCODE -ne 0) {
+              exit \$LASTEXITCODE
             }
           """
         }
